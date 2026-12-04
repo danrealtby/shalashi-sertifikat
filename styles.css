@@ -9,9 +9,9 @@
   --page-bg: #06100a;
   --font-serif: "Cormorant Garamond", "Times New Roman", serif;
   --font-sans: "Manrope", "Helvetica Neue", sans-serif;
-  --radius-cert: 14px;
-  --radius-panel: 14px;
-  --radius-btn: 10px;
+  --radius-cert: 18px;
+  --radius-panel: 18px;
+  --radius-btn: 12px;
 }
 
 *,
@@ -85,55 +85,55 @@ body {
 .border-outer {
   inset: 16px;
   border-width: 1px;
-  border-radius: 10px;
-  opacity: 0.88;
+  border-radius: 12px;
+  opacity: 0.82;
 }
 
 .border-inner {
-  inset: 22px;
+  inset: 23px;
   border-width: 1px;
-  border-radius: 7px;
-  opacity: 0.55;
+  border-radius: 9px;
+  opacity: 0.48;
 }
 
 /* Softened corner accents — gentle rounded L marks */
 .corner {
   position: absolute;
   z-index: 6;
-  width: 22px;
-  height: 22px;
+  width: 20px;
+  height: 20px;
   pointer-events: none;
   border-color: var(--gold);
   border-style: solid;
-  opacity: 0.85;
+  opacity: 0.72;
 }
 
 .corner-tl {
-  top: 12px;
-  left: 12px;
-  border-width: 1.5px 0 0 1.5px;
-  border-top-left-radius: 6px;
+  top: 13px;
+  left: 13px;
+  border-width: 1.25px 0 0 1.25px;
+  border-top-left-radius: 8px;
 }
 
 .corner-tr {
-  top: 12px;
-  right: 12px;
-  border-width: 1.5px 1.5px 0 0;
-  border-top-right-radius: 6px;
+  top: 13px;
+  right: 13px;
+  border-width: 1.25px 1.25px 0 0;
+  border-top-right-radius: 8px;
 }
 
 .corner-bl {
-  bottom: 12px;
-  left: 12px;
-  border-width: 0 0 1.5px 1.5px;
-  border-bottom-left-radius: 6px;
+  bottom: 13px;
+  left: 13px;
+  border-width: 0 0 1.25px 1.25px;
+  border-bottom-left-radius: 8px;
 }
 
 .corner-br {
-  bottom: 12px;
-  right: 12px;
-  border-width: 0 1.5px 1.5px 0;
-  border-bottom-right-radius: 6px;
+  bottom: 13px;
+  right: 13px;
+  border-width: 0 1.25px 1.25px 0;
+  border-bottom-right-radius: 8px;
 }
 
 .brand {
@@ -361,33 +361,33 @@ body {
   }
 
   .certificate {
-    border-radius: 12px;
+    border-radius: 14px;
   }
 
   .border-outer {
     inset: 10px;
-    border-radius: 8px;
+    border-radius: 10px;
   }
 
   .border-inner {
-    inset: 15px;
-    border-radius: 6px;
+    inset: 16px;
+    border-radius: 7px;
   }
 
   .corner {
-    width: 18px;
-    height: 18px;
+    width: 16px;
+    height: 16px;
   }
 
-  .corner-tl { top: 8px; left: 8px; }
-  .corner-tr { top: 8px; right: 8px; }
-  .corner-bl { bottom: 8px; left: 8px; }
-  .corner-br { bottom: 8px; right: 8px; }
+  .corner-tl { top: 9px; left: 9px; }
+  .corner-tr { top: 9px; right: 9px; }
+  .corner-bl { bottom: 9px; left: 9px; }
+  .corner-br { bottom: 9px; right: 9px; }
 
   .denomination {
     width: min(82%, 420px);
     padding: 0.7rem 1rem 0.85rem;
-    border-radius: 12px;
+    border-radius: 14px;
   }
 
   .footer {
