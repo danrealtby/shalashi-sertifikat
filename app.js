@@ -41,7 +41,7 @@
 
     try {
       const canvas = await html2canvas(cert, {
-        backgroundColor: "#0B1A0E",
+        backgroundColor: "#0C1C10",
         scale: Math.max(scale, 2),
         useCORS: true,
         allowTaint: true,
