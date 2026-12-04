@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Подарочный сертификат — База отдыха Шалаши</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@500;600&family=Montserrat:wght@300;400;500;600&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <div class="page">
+    <p class="hint">Нажмите на номинал, чтобы изменить текст или сумму</p>
+
+    <div class="cert-scale">
+      <article id="certificate" class="certificate" aria-label="Подарочный сертификат">
+        <div class="border-outer" aria-hidden="true"></div>
+        <div class="border-inner" aria-hidden="true"></div>
+        <div class="corner corner-tl" aria-hidden="true"></div>
+        <div class="corner corner-tr" aria-hidden="true"></div>
+        <div class="corner corner-bl" aria-hidden="true"></div>
+        <div class="corner corner-br" aria-hidden="true"></div>
+
+        <header class="brand">
+          <svg class="logo" viewBox="0 0 64 56" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+            <path d="M32 4 L58 48 H6 Z" stroke="currentColor" stroke-width="2.2" stroke-linejoin="round" fill="none"/>
+            <rect x="26" y="32" width="12" height="16" stroke="currentColor" stroke-width="2" fill="none"/>
+            <path d="M32 4 L32 14" stroke="currentColor" stroke-width="2" stroke-linecap="round"/>
+          </svg>
+          <h1 class="brand-name">БАЗА ОТДЫХА ШАЛАШИ</h1>
+          <p class="brand-sub">A-frame домики в лесу</p>
+        </header>
+
+        <section class="main">
+          <h2 class="title">Подарочный сертификат</h2>
+          <p class="tagline">на отдых среди природы</p>
+        </section>
+
+        <section class="denomination">
+          <label class="denom-label" for="denom-field">НОМИНАЛ / НАЗНАЧЕНИЕ</label>
+          <div
+            id="denom-field"
+            class="denom-value"
+            contenteditable="true"
+            spellcheck="false"
+            role="textbox"
+            aria-label="Номинал или назначение"
+          >400(четыресто) бел.руб.</div>
+        </section>
+
+        <div class="hills" aria-hidden="true">
+          <svg viewBox="0 0 1000 120" preserveAspectRatio="none">
+            <path class="hill hill-back" d="M0,120 L0,78 C80,58 140,92 220,70 C300,48 360,88 450,62 C540,36 620,78 710,55 C800,32 880,70 1000,48 L1000,120 Z"/>
+            <path class="hill hill-mid" d="M0,120 L0,95 C60,78 120,105 200,88 C280,70 340,100 420,82 C500,64 580,98 680,80 C780,62 860,95 1000,72 L1000,120 Z"/>
+            <path class="hill hill-front" d="M0,120 L0,108 C100,98 180,115 280,105 C380,95 460,118 560,108 C660,98 760,116 860,106 C920,100 960,112 1000,108 L1000,120 Z"/>
+          </svg>
+        </div>
+
+        <footer class="footer">
+          <span class="footer-left">ИП Новиков Д.В. | УНП 192931095</span>
+          <span class="footer-right">shalashi.by | @a_frame_shalashi</span>
+        </footer>
+      </article>
+    </div>
+
+    <div class="actions">
+      <button type="button" id="download-btn" class="download-btn">Скачать PNG</button>
+    </div>
+  </div>
+
+  <script src="https://cdn.jsdelivr.net/npm/html2canvas@1.4.1/dist/html2canvas.min.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>
